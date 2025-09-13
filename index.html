@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <button id="dark-toggle">🌙 Dark Mode</button>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1><span class="cook">🧑‍🍳</span> Recipe Finder</h1>
+    </header>
+
+    <!-- Search Box -->
+    <div class="search-box">
+      <div id="loader" style="display: none;">Loading...</div>
+      <input type="text" id="search" placeholder="Enter a dish name..." />
+      <button id="search-button">Search</button>
+    </div>
+
+    <!-- Recipe Display Area -->
+    <div id="recipe-container" style="display: none;">
+  <!-- Instructions Section -->
+  <div id="instructions-section">
+    <h2 id="recipe-title"></h2>
+    <ol id="instructions"></ol>
+  </div>
+
+
+ <!-- Sidebar Section -->
+  <div id="side-section">
+    <img id="meal-img" src="" alt="Recipe Image" />
+    <h3>Ingredients</h3>
+    <ul id="ingredients"></ul>
+  </div>
+</div>
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
